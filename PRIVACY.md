@@ -15,7 +15,7 @@ L'application envoie et reçoit des données **uniquement entre le téléphone e
 - **Identifiants de connexion** : jetons de session des services connectés, conservés sur le téléphone.
 - **Agenda, tâches, contacts et anniversaires** : lus et modifiés sur votre Nextcloud.
 - **Messages, publications du mur, photos et messages vocaux** : envoyés aux membres de votre famille via vos propres serveurs.
-- **Position** : seulement si vous activez le partage de position. Elle est alors envoyée à votre serveur Home Assistant et visible des membres de la famille autorisés, y compris lorsque l'application est en arrière-plan. Vous pouvez la désactiver à tout moment dans les réglages de l'application.
+- **Position** : jamais en arrière-plan ni en continu. Elle n'est lue que lorsque vous publiez vous-même un « Je suis là » : elle est alors jointe à cette publication, envoyée à votre serveur PocketBase et visible des seules personnes à qui vous l'adressez. Vous pouvez supprimer la publication à tout moment. La carte du foyer affiche aussi les positions que votre propre serveur Home Assistant connaît déjà (appli Home Assistant Companion), sans que Tribulle ne les envoie.
 - **Microphone** : utilisé seulement pendant l'enregistrement d'un message vocal que vous lancez vous-même.
 - **Photos** : seulement celles que vous choisissez de partager.
 
@@ -37,4 +37,4 @@ Pour toute question : utilisez l'adresse e-mail du développeur indiquée sur la
 
 # Tribulle privacy policy (summary in English)
 
-Babasoft collects **no data**. Tribulle has no ads, analytics or third-party crash reporting. The app only exchanges data between the phone and the self-hosted servers configured by each family (Nextcloud, KitchenOwl, Immich, Home Assistant, PocketBase). Location is shared, including in the background, only when the user enables it, and only with the family's own Home Assistant server. Contact: see the developer e-mail address on the Google Play listing.
+Babasoft collects **no data**. Tribulle has no ads, analytics or third-party crash reporting. The app only exchanges data between the phone and the self-hosted servers configured by each family (Nextcloud, KitchenOwl, Immich, Home Assistant, PocketBase). Location is never read in the background: it is only attached to an “I am here” post the user publishes, stored on the family's own PocketBase server. Contact: see the developer e-mail address on the Google Play listing.
